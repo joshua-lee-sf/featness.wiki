@@ -1,1 +1,12 @@
-Welcome to the featness wiki!
+# Home
+
+Welcome to Featness! An original exercise application with a food entry element.
+
+# Featness Design Documents
+
+[Featness Live Site](https://joshlikestocode.com)
+* [Feature List]
+* [Schema]
+* [State Shape]
+* [Frontend Routes]
+* [Backend Routes]
